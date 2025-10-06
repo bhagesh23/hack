@@ -1,0 +1,34 @@
+/* FullCalendar Dark Mode Overrides */
+.dark .fc {
+  --fc-border-color: theme('colors.slate.700');
+  --fc-daygrid-day-bg-color: theme('colors.slate.800');
+  --fc-list-day-text-color: theme('colors.white');
+  --fc-list-event-hover-bg-color: theme('colors.slate.700');
+}
+
+.dark .fc .fc-col-header-cell-cushion,
+.dark .fc .fc-daygrid-day-number,
+.dark .fc .fc-list-day-side-text,
+.dark .fc .fc-list-event-time {
+  color: theme('colors.slate.300');
+}
+
+.dark .fc-button {
+  background-color: theme('colors.slate.700') !important;
+  border-color: theme('colors.slate.600') !important;
+  color: theme('colors.slate.200') !important;
+}
+
+.dark .fc-button-primary:not(:disabled).fc-button-active,
+.dark .fc-button-primary:not(:disabled):active {
+  background-color: theme('colors.blue.600') !important;
+  border-color: theme('colors.blue.600') !important;
+}
+
+.dark .fc-toolbar-title {
+  color: theme('colors.white');
+}
+
+.fc-event {
+  cursor: pointer;
+}

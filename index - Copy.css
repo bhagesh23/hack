@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 30 64 175;
+    --color-secondary: 16 185 129;
+    --color-accent: 245 158 11;
+  }
+
+  .dark {
+    --color-primary: 59 130 246;
+    --color-secondary: 52 211 153;
+    --color-accent: 251 191 36;
+  }
+
+  .impact-pride {
+    --color-primary: 147 51 234;
+    --color-secondary: 236 72 153;
+    --color-accent: 251 146 60;
+
+    background: linear-gradient(135deg, #1e1b4b 0%, #7e22ce 50%, #db2777 100%);
+  }
+
+  .impact-pride body {
+    background: transparent;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.impact-pride {
+  color: white;
+}
+
+.impact-pride .bg-slate-50,
+.impact-pride .dark\\:bg-slate-900 {
+  background: transparent;
+}
+
+input[type="range"] {
+  @apply accent-blue-600;
+}
+
+input[type="checkbox"] {
+  @apply accent-blue-600;
+}
